@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
-- Pillar's ARR growth is now **1M€→6M€** (was 5M€) everywhere: headline stat, job entry, bio and
+- Pillar's ARR growth is now **1M→6M€** (was 5M€) everywhere: headline stat, job entry, bio and
   link-preview description.
 - The Pillar job entry now says I'm part of the team that grew the company.
 
