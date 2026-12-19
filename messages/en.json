@@ -9,7 +9,7 @@
   "drive": {
     "meta": {
       "title": "Amirreza Jolani — Sunset Island",
-      "description": "Drive around a pixel-art island to explore the work of Amirreza Jolani Mameghani, Fullstack Engineer in Milan who shipped Pillar's Stripe upsell checkout during its growth from 1M€ to 5M€ ARR."
+      "description": "Drive around a pixel-art island to explore the work of Amirreza Jolani Mameghani, Fullstack Engineer in Milan who shipped Pillar's Stripe upsell checkout during its growth from 1M€ to 6M€ ARR."
     },
     "cv": {
       "title": "Amirreza Jolani — CV",
@@ -186,7 +186,7 @@
       "location": "Milan, Italy",
       "years": "5+ years",
       "focus": "React, Next.js & Node.js",
-      "bio": "Fullstack Engineer with 5+ years of experience building production web apps end to end in TypeScript: expert-level React and Next.js on the frontend, Node.js, Deno and Python/Django with PostgreSQL on the backend. I build production LLM agents with Mastra and LangChain/LangGraph, evaluated with Braintrust, and work daily with Claude Code, agent skills and MCP. At Pillar, during the company's growth from 1M€ to around 5M€ ARR, I own features from analysis to delivery with Product and Design, including the Stripe upsell checkout.",
+      "bio": "Fullstack Engineer with 5+ years of experience building production web apps end to end in TypeScript: expert-level React and Next.js on the frontend, Node.js, Deno and Python/Django with PostgreSQL on the backend. I build production LLM agents with Mastra and LangChain/LangGraph, evaluated with Braintrust, and work daily with Claude Code, agent skills and MCP. At Pillar, during the company's growth from 1M€ to around 6M€ ARR, I own features from analysis to delivery with Product and Design, including the Stripe upsell checkout.",
       "funFact": "I speak Persian, English, some Italian and some German. My MSc research at Padua was on AI-driven personalisation and adaptive UX.",
       "cv": "↓ Download CV",
       "stats": {
@@ -214,7 +214,7 @@
         "role": "Fullstack Engineer",
         "years": "May 2026–Now",
         "kind": "Current · Milan",
-        "text": "Joined Pillar, a construction-software startup, during its growth from 1M€ to 5M€ ARR. Shipped the seat-based Stripe upsell checkout, a compliance-document module and a site-contact module, instrumented PostHog, and closed i18n gaps for Spain, Colombia, Mexico and Brazil. Cut monorepo lint passes from ~71s to ~9s and Vercel builds by ~45%."
+        "text": "Part of the team that grew Pillar, a construction-software startup, from 1M€ to 6M€ ARR. Shipped the seat-based Stripe upsell checkout, a compliance-document module and a site-contact module, instrumented PostHog, and closed i18n gaps for Spain, Colombia, Mexico and Brazil. Cut monorepo lint passes from ~71s to ~9s and Vercel builds by ~45%."
       },
       "ofoundation": {
         "role": "Fullstack Engineer",

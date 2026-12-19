@@ -14,7 +14,7 @@ export const profile = {
     "https://www.linkedin.com/in/amirjm/details/recommendations/",
   /** drive.profile.stats.<id> */
   stats: [
-    { id: "arr", value: "1M€→5M€" },
+    { id: "arr", value: "1M€→6M€" },
     { id: "years", value: "5+" },
     { id: "incidents", value: "−40%" },
   ],
