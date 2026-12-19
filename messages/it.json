@@ -9,7 +9,7 @@
   "drive": {
     "meta": {
       "title": "Amirreza Jolani — Sunset Island",
-      "description": "Guida su un'isola in pixel art per scoprire il lavoro di Amirreza Jolani Mameghani, Fullstack Engineer a Milano che ha rilasciato il checkout di upsell con Stripe di Pillar durante la sua crescita da 1 a 5 milioni di euro di ARR."
+      "description": "Guida su un'isola in pixel art per scoprire il lavoro di Amirreza Jolani Mameghani, Fullstack Engineer a Milano che ha rilasciato il checkout di upsell con Stripe di Pillar durante la sua crescita da 1 a 6 milioni di euro di ARR."
     },
     "cv": {
       "title": "Amirreza Jolani — CV",
@@ -186,7 +186,7 @@
       "location": "Milano, Italia",
       "years": "5+ anni",
       "focus": "React, Next.js e Node.js",
-      "bio": "Fullstack Engineer con oltre 5 anni di esperienza nello sviluppo end-to-end di web app in produzione con TypeScript: esperto di React e Next.js sul frontend, Node.js, Deno e Python/Django con PostgreSQL sul backend. Costruisco agenti LLM in produzione con Mastra e LangChain/LangGraph, li valuto con Braintrust e lavoro ogni giorno con Claude Code, agent skill e MCP. In Pillar, durante la crescita dell'azienda da 1 a circa 5 milioni di euro di ARR, seguo le funzionalità dall'analisi al rilascio insieme a Product e Design, tra cui il checkout di upsell con Stripe.",
+      "bio": "Fullstack Engineer con oltre 5 anni di esperienza nello sviluppo end-to-end di web app in produzione con TypeScript: esperto di React e Next.js sul frontend, Node.js, Deno e Python/Django con PostgreSQL sul backend. Costruisco agenti LLM in produzione con Mastra e LangChain/LangGraph, li valuto con Braintrust e lavoro ogni giorno con Claude Code, agent skill e MCP. In Pillar, durante la crescita dell'azienda da 1 a circa 6 milioni di euro di ARR, seguo le funzionalità dall'analisi al rilascio insieme a Product e Design, tra cui il checkout di upsell con Stripe.",
       "funFact": "Parlo persiano, inglese, un po' di italiano e un po' di tedesco. La mia ricerca magistrale a Padova riguardava la personalizzazione basata sull'IA e la UX adattiva.",
       "cv": "↓ Scarica il CV",
       "stats": {
@@ -214,7 +214,7 @@
         "role": "Fullstack Engineer",
         "years": "Mag 2026–oggi",
         "kind": "Attuale · Milano",
-        "text": "Sono entrato in Pillar, startup di software per l'edilizia, durante la sua crescita da 1 a 5 milioni di euro di ARR. Ho rilasciato il checkout di upsell con Stripe basato sui posti, un modulo per i documenti di conformità e un modulo per i contatti di cantiere, integrato PostHog e colmato le lacune di i18n per Spagna, Colombia, Messico e Brasile. Ho ridotto il lint del monorepo da ~71 s a ~9 s e le build su Vercel del ~45%."
+        "text": "Faccio parte del team che ha portato Pillar, startup di software per l'edilizia, da 1 a 6 milioni di euro di ARR. Ho rilasciato il checkout di upsell con Stripe basato sui posti, un modulo per i documenti di conformità e un modulo per i contatti di cantiere, integrato PostHog e colmato le lacune di i18n per Spagna, Colombia, Messico e Brasile. Ho ridotto il lint del monorepo da ~71 s a ~9 s e le build su Vercel del ~45%."
       },
       "ofoundation": {
         "role": "Fullstack Engineer",
